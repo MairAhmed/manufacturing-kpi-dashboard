@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(dataviz)",
+      "Skill(dataviz:*)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(node server/seed.js)",
+      "Bash(curl -s \"http://localhost:5173/api/step-yield?days=30\")",
+      "Bash(curl -s \"http://localhost:5173/api/summary?days=30&product=All\")",
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(git credential *)"
+    ]
+  }
+}
